@@ -1,0 +1,6 @@
+{
+  "name": "so-tay-xnk",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test test/tax-calc.test.js test/freight-calc.test.js", "start": "npx --yes serve -l 5173 ." }
+}
